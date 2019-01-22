@@ -2,7 +2,7 @@
 **Passo 1 - Instalar plug-in do US-UID no Eclipse**
 * No Eclipse, clique em **Help**->**Install New Software**. Clique em **Add Repository**. No campo **Name** informe **Scenario** e no campo **Location** informe **http://agil.inf.ufsc.br/us/site-plugin/**. Adicionado o local, prossiga com o processo normal de instalação de um plug-in no Eclipse. Ao final da instalação será necessário reiniciar o eclipse.
 
-# ATENÇÃO: Este plug-in funciona somente em ambiente Linux, Unix e MacOS.
+# ATENÇÃO: Este plug-in funciona somente em ambientes Linux, Unix e MacOS.
 
 **Passo 2 - Criando o projeto no Eclipse**
 * No Eclipse, baixe o master do Projeto e crie um branch chamado: **US-UIDEx002**.
