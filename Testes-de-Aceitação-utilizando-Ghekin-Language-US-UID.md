@@ -37,3 +37,5 @@
 * Para criar o glue code, pode ser necessário visualizar o atributo model e value dos elementos do diagrama, para ver estes atributos acesse o diagrama US-UID através do editor SC3N4R10, este editor está disponível "as a service" no endereço: http://agil.inf.ufsc.br/us/. Na ferramenta web, os cenário deste projeto estão no pacote: br.ufsc.bankapp. Atenção para duas coisas:
 1 - Se você editar os cenários na ferramenta web não terá impacto no seu projeto, pois estes cenários já foram exportados do editor e importados para o seu projeto.
 2 - Nos cenários do editor Web, a palavras estão acentuadas. No cenário do seu projeto, as palavras não estão acentuadas. 
+
+Mais informações em: https://github.com/douglashiura/us-uid/wiki
