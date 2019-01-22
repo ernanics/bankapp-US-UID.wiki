@@ -24,3 +24,16 @@
 > Preencha o campo **Branch name** com **US-UIDEx002** e clique em **Finish**
 >
 > Pronto! O Projeto está configurado e você está trabalhando no seu próprio branch.
+
+**Passo 3 - Abrir a visão dos testes e a visão do desenho do cenário**
+* No menu Eclipse, clique em **Window**->**Show View**->**Other**. Clique sobre a pasta **Scenario** e selecione as duas opções **Scenario** e **Tests**. 
+
+**Passo 4 - Executar os testes**
+* No Eclipse, clique com o botão direito do mouse no arquivo **.us** ou no pacote onde estão os arquivos **.us**. No menu de contexto clique em **Run as**->**Scenario**.
+* Para ver os resultados dos testes graficamente, na visão **Tests** no plug-in **Scenario**, após executado o teste, clique sobre o nome da Fixture. Na visão **Scenario** irá aparecer o US-UID com o resultado dos teste.
+
+**Passo 5 - Criando o código de cola**
+* O código de cola no US-UID é chamado do fixture. Essas fixture podem ter features que as apoiam. As features são classes que não são do domínio de negócio e seu objetivo é facilitar o desenvolvimento do glue code. As fixture são o próprio glue code, são elas que conectam os diagramas US-UID com o SUT (system under test). 
+* Para criar o glue code, pode ser necessário visualizar o atributo model e value dos elementos do diagrama, para ver estes atributos acesse o diagrama US-UID através do editor SC3N4R10, este editor está disponível "as a service" no endereço: http://agil.inf.ufsc.br/us/. Na ferramenta web, os cenário deste projeto estão no pacote: br.ufsc.bankapp. Atenção para duas coisas:
+1 - Se você editar os cenários na ferramenta web não terá impacto no seu projeto, pois estes cenários já foram exportados do editor e importados para o seu projeto.
+2 - Nos cenários do editor Web, a palavras estão acentuadas. No cenário do seu projeto, as palavras não estão acentuadas. 
